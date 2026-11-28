@@ -8,7 +8,7 @@ This module introduced the fundamentals of operating systems and how they manage
 
 ## Rooms Completed
 
-- [**Operating Systems: Introduction**](https://github.com/DST05/cybersecurity-portfolio---TryHackMe/blob/main/TryHackMe/Pre-Security/Operating-Systems-Basics/Operating-Systems-Basics-IntroductionREADME.md)
+- [**Operating Systems: Introduction**](https://github.com/DST05/cybersecurity-portfolio---TryHackMe/blob/main/TryHackMe/Pre-Security/Operating-Systems-Basics/Operating-Systems-Introduction/README.md)
 - [**Windows Basics**](./Windows-Basics/README.md)
 - [**Linux CLI Basics**](./Linux-CLI-Basics/README.md)
 - [**Windows CLI Basics**](./Windows-CLI-Basics/README.md)
